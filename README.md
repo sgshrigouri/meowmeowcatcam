@@ -84,3 +84,27 @@ requirements.txt  Python dependencies
 2. Run `python -m http.server 8000`.
 3. Open `http://localhost:8000` in your browser.
 4. Allow camera access when prompted.
+
+## Running the Desktop Version on Windows
+
+1. Make sure Python 3.11 is installed.
+2. Create a virtual environment:
+
+```cmd
+python -m venv .venv
+.venv\Scripts\activate
+```
+
+3. Install the required packages:
+
+```cmd
+pip install opencv-python numpy mediapipe
+```
+
+4. Run the application:
+
+```cmd
+python gesture_meme.py
+```
+
+The application uses the webcam to detect gestures and displays the corresponding cat meme.
